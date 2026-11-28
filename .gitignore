@@ -1,0 +1,7 @@
+# Runtime submissions (never commit real applicant data)
+data/*.jsonl
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.swp

@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Online registration form with instant, styled confirmation.">
+  <title>Online Application | Meridian Institute</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Meridian Institute home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>Meridian<span class="brand-accent"> Institute</span></span>
+      </a>
+      <span class="header-tag"><span class="dot" aria-hidden="true"></span> Applications are open</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Applications for the 2026 intake</p>
+      <h1>Start your application</h1>
+      <p class="hero-copy">Tell us a little about yourself. When you submit, a neatly formatted summary appears right here — no page reload, no waiting.</p>
+    </section>
+
+    <div class="content-grid" id="contentGrid">
+      <section class="card form-card" id="formCard" aria-labelledby="formTitle">
+        <div class="card-head">
+          <div>
+            <h2 id="formTitle">Registration details</h2>
+            <p class="muted">Fields marked <span class="required">*</span> are required.</p>
+          </div>
+          <span class="step-badge">Step 1 of 1</span>
+        </div>
+
+        <div class="alert" id="formAlert" role="alert" aria-live="assertive" hidden></div>
+
+        <form id="applicationForm" action="submit.php" method="post" novalidate autocomplete="on">
+          <p class="section-label">Personal information</p>
+
+          <div class="grid-two">
+            <div class="field span-all">
+              <label for="full_name">Full name <span class="required">*</span></label>
+              <input id="full_name" name="full_name" type="text" placeholder="e.g. Jordan Lee" autocomplete="name" maxlength="100" aria-describedby="err-full_name">
+              <small class="error" id="err-full_name"></small>
+            </div>
+
+            <div class="field">
+              <label for="email">Email address <span class="required">*</span></label>
+              <input id="email" name="email" type="email" placeholder="jordan@example.com" autocomplete="email" maxlength="150" aria-describedby="err-email">
+              <small class="error" id="err-email"></small>
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone number <span class="required">*</span></label>
+              <input id="phone" name="phone" type="tel" placeholder="+1 555 123 4567" autocomplete="tel" maxlength="20" aria-describedby="err-phone">
+              <small class="error" id="err-phone"></small>
+            </div>
+
+            <div class="field">
+              <label for="dob">Date of birth</label>
+              <input id="dob" name="dob" type="date" autocomplete="bday" aria-describedby="err-dob">
+              <small class="error" id="err-dob"></small>
+            </div>
+
+            <fieldset class="field" aria-describedby="err-gender">
+              <legend>Gender <span class="required">*</span></legend>
+              <div class="choice-row">
+                <label class="choice"><input type="radio" name="gender" value="Female"> Female</label>
+                <label class="choice"><input type="radio" name="gender" value="Male"> Male</label>
+                <label class="choice"><input type="radio" name="gender" value="Other"> Other</label>
+                <label class="choice"><input type="radio" name="gender" value="Prefer not to say"> Prefer not to say</label>
+              </div>
+              <small class="error" id="err-gender"></small>
+            </fieldset>
+          </div>
+
+          <p class="section-label">Contact details</p>
+
+          <div class="grid-two">
+            <div class="field span-all">
+              <label for="address">Street address</label>
+              <input id="address" name="address" type="text" placeholder="House number and street" autocomplete="street-address" maxlength="180">
+            </div>
+
+            <div class="field">
+              <label for="city">City</label>
+              <input id="city" name="city" type="text" placeholder="Your city" autocomplete="address-level2" maxlength="80">
+            </div>
+
+            <div class="field">
+              <label for="postal_code">Postal / ZIP code</label>
+              <input id="postal_code" name="postal_code" type="text" placeholder="e.g. 10001" autocomplete="postal-code" maxlength="20">
+            </div>
+
+            <div class="field span-all">
+              <label for="country">Country <span class="required">*</span></label>
+              <select id="country" name="country" aria-describedby="err-country">
+                <option value="">Select your country</option>
+                <option>Australia</option>
+                <option>Canada</option>
+                <option>India</option>
+                <option>Nigeria</option>
+                <option>Philippines</option>
+                <option>South Africa</option>
+                <option>United Kingdom</option>
+                <option>United States</option>
+                <option>Other</option>
+              </select>
+              <small class="error" id="err-country"></small>
+            </div>
+          </div>
+
+          <p class="section-label">Program &amp; background</p>
+
+          <div class="grid-two">
+            <div class="field">
+              <label for="program">Program <span class="required">*</span></label>
+              <select id="program" name="program" aria-describedby="err-program">
+                <option value="">Choose a program</option>
+                <option>Computer Science</option>
+                <option>Information Technology</option>
+                <option>Business Administration</option>
+                <option>Nursing</option>
+                <option>Engineering</option>
+                <option>Other</option>
+              </select>
+              <small class="error" id="err-program"></small>
+            </div>
+
+            <div class="field">
+              <label for="qualification">Highest qualification <span class="required">*</span></label>
+              <select id="qualification" name="qualification" aria-describedby="err-qualification">
+                <option value="">Select qualification</option>
+                <option>High School / Equivalent</option>
+                <option>Diploma</option>
+                <option>Bachelor's Degree</option>
+                <option>Master's Degree</option>
+                <option>Doctorate</option>
+                <option>Other</option>
+              </select>
+              <small class="error" id="err-qualification"></small>
+            </div>
+
+            <fieldset class="field span-all" aria-describedby="err-skills">
+              <legend>Skills <span class="required">*</span> <span class="hint">(choose at least one)</span></legend>
+              <div class="choice-row">
+                <label class="choice"><input type="checkbox" name="skills[]" value="HTML/CSS"> HTML/CSS</label>
+                <label class="choice"><input type="checkbox" name="skills[]" value="JavaScript"> JavaScript</label>
+                <label class="choice"><input type="checkbox" name="skills[]" value="PHP"> PHP</label>
+                <label class="choice"><input type="checkbox" name="skills[]" value="Databases"> Databases</label>
+                <label class="choice"><input type="checkbox" name="skills[]" value="Communication"> Communication</label>
+                <label class="choice"><input type="checkbox" name="skills[]" value="Teamwork"> Teamwork</label>
+              </div>
+              <small class="error" id="err-skills"></small>
+            </fieldset>
+
+            <div class="field span-all">
+              <label for="message">Why are you applying? <span class="hint">(optional)</span></label>
+              <textarea id="message" name="message" rows="4" maxlength="600" placeholder="A short note about your goals..."></textarea>
+            </div>
+          </div>
+
+          <div class="field consent" aria-describedby="err-terms">
+            <label class="choice">
+              <input id="terms" name="terms" type="checkbox" value="1">
+              <span>I confirm the information above is accurate and I agree to the terms of registration. <span class="required">*</span></span>
+            </label>
+            <small class="error" id="err-terms"></small>
+          </div>
+
+          <div class="hp-field" aria-hidden="true">
+            <label for="website">Website (leave blank)</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="submitBtn">
+              <span class="btn-label">Submit application</span>
+              <span class="spinner" aria-hidden="true"></span>
+            </button>
+            <button type="reset" class="btn btn-ghost" id="resetBtn">Clear form</button>
+          </div>
+        </form>
+      </section>
+
+      <aside class="card aside-card" aria-label="Application information">
+        <div class="aside-icon" aria-hidden="true">✦</div>
+        <h2>What happens next?</h2>
+        <ol class="steps">
+          <li><span>1</span><div><strong>Submit the form</strong><p>Your details are checked instantly in the browser and on the server.</p></div></li>
+          <li><span>2</span><div><strong>Get your receipt</strong><p>A formatted summary with a reference number appears on screen.</p></div></li>
+          <li><span>3</span><div><strong>Save a copy</strong><p>Use the print button to keep a PDF or paper copy of your application.</p></div></li>
+        </ol>
+        <div class="aside-note">
+          <strong>Need help?</strong>
+          <p>Email <a href="mailto:admissions@example.com">admissions@example.com</a> and we'll get back to you within two working days.</p>
+        </div>
+      </aside>
+    </div>
+
+    <section class="card receipt-card" id="receiptCard" aria-labelledby="receiptTitle" hidden>
+      <div class="receipt-top">
+        <div class="check-circle" aria-hidden="true">✓</div>
+        <div>
+          <p class="eyebrow">Submission complete</p>
+          <h2 id="receiptTitle">You're all set, <span id="receiptFirstName">there</span>!</h2>
+          <p class="muted" id="receiptMessage">Your application has been received.</p>
+        </div>
+      </div>
+
+      <div class="receipt-meta">
+        <div><span>Reference number</span><strong id="receiptReference">—</strong></div>
+        <div><span>Submitted on</span><strong id="receiptDate">—</strong></div>
+        <div><span>Status</span><strong class="badge badge-success">Received</strong></div>
+      </div>
+
+      <h3 class="receipt-section-title">Application summary</h3>
+      <div class="receipt-grid" id="receiptDetails"></div>
+
+      <div class="receipt-footnote" id="receiptFootnote" hidden></div>
+
+      <div class="receipt-actions">
+        <button type="button" class="btn btn-primary" id="printBtn">Print / save as PDF</button>
+        <button type="button" class="btn btn-ghost" id="anotherBtn">Submit another application</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Meridian Institute · Online registration</p>
+  </footer>
+
+  <script src="vendor/jquery-3.7.1.min.js"></script>
+  <script>
+    if (!window.jQuery) {
+      document.write('<script src="https://code.jquery.com/jquery-3.7.1.min.js"><\/script>');
+    }
+  </script>
+  <script src="js/app.js"></script>
+</body>
+</html>
